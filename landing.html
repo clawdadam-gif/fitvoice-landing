@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitVoice - AI-Powered Meal & Workout Tracker | Just Speak, We Track</title>
+    <meta name="description" content="Track meals and workouts with voice notes powered by AI. No typing, no apps - just send voice notes and get instant calorie tracking, macros, and progress reports.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-900 text-white">
+    <!-- Hero Section -->
+    <section class="min-h-screen flex items-center justify-center relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-purple-900/50 via-blue-900/50 to-teal-900/50"></div>
+        <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxnIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iMC4wNSI+PHBhdGggZD0iTTM2IDM0djEtMWgxdjF6Ii8+PC9nPjwvZz48L3N2Zz4=')] opacity-20"></div>
+
+        <div class="relative z-10 max-w-6xl mx-auto px-6 py-20 text-center">
+            <div class="mb-6">
+                <span class="inline-block px-4 py-2 bg-gradient-to-r from-purple-500 to-blue-500 rounded-full text-sm font-semibold mb-6">
+                    🎤 14-Day Free Trial • Cancel Anytime
+                </span>
+            </div>
+
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-purple-400 via-blue-400 to-teal-400 bg-clip-text text-transparent">
+                Stop Typing Your Meals.<br>
+                <span class="text-white">Just Speak.</span>
+            </h1>
+
+            <div class="mb-4 inline-block px-4 py-2 bg-green-500/20 border border-green-500 rounded-lg">
+                <span class="text-green-400 font-semibold">🎉 LIVE NOW:</span> <a href="https://t.me/FitVoiceBot" target="_blank" class="text-white hover:text-green-300 underline">@FitVoiceBot</a>
+            </div>
+
+            <p class="text-xl md:text-2xl text-gray-300 mb-8 max-w-3xl mx-auto">
+                The AI-powered tracker that transcribes your voice notes, calculates calories & macros instantly, and reports back to you on Telegram. No apps, no typing, no hassle.
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-4 justify-center mb-12">
+                <a href="https://t.me/FitVoiceBot" target="_blank" class="px-8 py-4 bg-gradient-to-r from-purple-500 to-blue-500 rounded-lg font-bold text-lg hover:scale-105 transition-transform shadow-lg shadow-purple-500/50">
+                    Start 14-Day Free Trial
+                </a>
+                <a href="#how-it-works" class="px-8 py-4 bg-gray-800 border border-gray-700 rounded-lg font-bold text-lg hover:bg-gray-700 transition-colors">
+                    See How It Works
+                </a>
+            </div>
+
+            <div class="mt-6 text-center">
+                <p class="text-sm text-gray-400">
+                    🎉 <strong>LIVE NOW:</strong> <a href="https://t.me/FitVoiceBot" target="_blank" class="text-purple-400 hover:text-purple-300">@FitVoiceBot</a> on Telegram
+                </p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto">
+                <div class="bg-gray-800/50 backdrop-blur rounded-lg p-4 border border-gray-700">
+                    <div class="text-3xl font-bold text-purple-400">98%</div>
+                    <div class="text-sm text-gray-400">Transcription Accuracy</div>
+                </div>
+                <div class="bg-gray-800/50 backdrop-blur rounded-lg p-4 border border-gray-700">
+                    <div class="text-3xl font-bold text-blue-400">~2s</div>
+                    <div class="text-sm text-gray-400">Processing Time</div>
+                </div>
+                <div class="bg-gray-800/50 backdrop-blur rounded-lg p-4 border border-gray-700">
+                    <div class="text-3xl font-bold text-teal-400">30+</div>
+                    <div class="text-sm text-gray-400">Foods in Database</div>
+                </div>
+                <div class="bg-gray-800/50 backdrop-blur rounded-lg p-4 border border-gray-700">
+                    <div class="text-3xl font-bold text-green-400">∞</div>
+                    <div class="text-sm text-gray-400">Voice Notes</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="py-20 bg-gray-800">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12">How It Works</h2>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-900 rounded-xl p-8 border border-gray-700 hover:border-purple-500 transition-colors">
+                    <div class="w-16 h-16 bg-purple-500/20 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-microphone text-3xl text-purple-400"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">1. Send Voice Note</h3>
+                    <p class="text-gray-400">
+                        Record a quick voice note on Telegram. Say what you ate or how you worked out. Takes 10 seconds.
+                    </p>
+                    <div class="mt-6 p-4 bg-gray-800 rounded-lg">
+                        <p class="text-sm text-gray-300 italic">"Just had a chicken salad with avocado, about 400 calories"</p>
+                    </div>
+                </div>
+
+                <div class="bg-gray-900 rounded-xl p-8 border border-gray-700 hover:border-blue-500 transition-colors">
+                    <div class="w-16 h-16 bg-blue-500/20 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-brain text-3xl text-blue-400"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">2. AI Transcribes</h3>
+                    <p class="text-gray-400">
+                        Our AI transcribes your voice, detects foods, calculates calories & macros automatically. 98% accurate.
+                    </p>
+                    <div class="mt-6 p-4 bg-gray-800 rounded-lg">
+                        <p class="text-sm text-gray-300">🔥 400 cal | 💪 20g protein | 🍞 8g carbs | 🥑 15g fat</p>
+                    </div>
+                </div>
+
+                <div class="bg-gray-900 rounded-xl p-8 border border-gray-700 hover:border-teal-500 transition-colors">
+                    <div class="w-16 h-16 bg-teal-500/20 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-chart-line text-3xl text-teal-400"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">3. Track Progress</h3>
+                    <p class="text-gray-400">
+                        Get instant summary back on Telegram. View daily totals, trends, and stay on track with your goals.
+                    </p>
+                    <div class="mt-6 p-4 bg-gray-800 rounded-lg">
+                        <p class="text-sm text-gray-300">📊 Today: 1,850 cal | 120g protein | On track! ✅</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="py-20 bg-gray-900">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12">Why People Love FitVoice</h2>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="flex gap-4">
+                    <div class="w-12 h-12 bg-purple-500/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                        <i class="fas fa-bolt text-purple-400"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">Lightning Fast</h3>
+                        <p class="text-gray-400">Transcription in ~2 seconds. No waiting, no delays. Just instant results.</p>
+                    </div>
+                </div>
+
+                <div class="flex gap-4">
+                    <div class="w-12 h-12 bg-blue-500/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                        <i class="fas fa-check-double text-blue-400"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">98% Accurate</h3>
+                        <p class="text-gray-400">Powered by Whisper AI - the most accurate speech recognition available.</p>
+                    </div>
+                </div>
+
+                <div class="flex gap-4">
+                    <div class="w-12 h-12 bg-teal-500/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                        <i class="fas fa-robot text-teal-400"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">Smart Detection</h3>
+                        <p class="text-gray-400">Auto-detects meals vs workouts. Extracts quantities automatically.</p>
+                    </div>
+                </div>
+
+                <div class="flex gap-4">
+                    <div class="w-12 h-12 bg-green-500/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                        <i class="fab fa-telegram text-green-400"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">Works on Telegram</h3>
+                        <p class="text-gray-400">No new app to download. Use the app you already have on your phone.</p>
+                    </div>
+                </div>
+
+                <div class="flex gap-4">
+                    <div class="w-12 h-12 bg-yellow-500/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                        <i class="fas fa-utensils text-yellow-400"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">30+ Foods Database</h3>
+                        <p class="text-gray-400">Comprehensive nutrition database with proteins, carbs, fats, veggies, and more.</p>
+                    </div>
+                </div>
+
+                <div class="flex gap-4">
+                    <div class="w-12 h-12 bg-red-500/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                        <i class="fas fa-chart-pie text-red-400"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">Full Macro Tracking</h3>
+                        <p class="text-gray-400">Calories, protein, carbs, fats - everything calculated instantly.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="py-20 bg-gray-800">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-4">Simple, Transparent Pricing</h2>
+            <p class="text-gray-400 text-center mb-12">14-day free trial on all plans. Cancel anytime from your Stripe portal.</p>
+
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <!-- Starter -->
+                <div class="bg-gradient-to-b from-purple-900/50 to-blue-900/50 rounded-xl p-8 border border-purple-500 relative">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 px-4 py-1 bg-gradient-to-r from-purple-500 to-blue-500 rounded-full text-sm font-semibold">
+                        Most Popular
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Starter</h3>
+                    <div class="text-4xl font-bold mb-4">$9.99<span class="text-lg text-gray-400">/mo</span></div>
+                    <p class="text-sm text-purple-300 mb-6">🎁 14-day free trial</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-green-400"></i>
+                            <span>Unlimited voice notes</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-green-400"></i>
+                            <span>Full macro tracking</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-green-400"></i>
+                            <span>Daily summaries</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-green-400"></i>
+                            <span>Telegram integration</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-clock text-yellow-400"></i>
+                            <span class="text-yellow-300">Weekly reports (coming soon)</span>
+                        </li>
+                    </ul>
+                    <a href="https://buy.stripe.com/00w14n6Mq1df0zp8xP6c00y" target="_blank" class="block text-center py-3 bg-gradient-to-r from-purple-500 to-blue-500 rounded-lg font-semibold hover:scale-105 transition-transform">
+                        Start 14-Day Free Trial
+                    </a>
+                </div>
+
+                <!-- Pro -->
+                <div class="bg-gray-900 rounded-xl p-8 border border-gray-700">
+                    <h3 class="text-xl font-bold mb-2">Pro</h3>
+                    <div class="text-4xl font-bold mb-4">$19.99<span class="text-lg text-gray-400">/mo</span></div>
+                    <p class="text-sm text-green-300 mb-6">🎁 14-day free trial</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center gap-2 text-gray-300">
+                            <i class="fas fa-check text-green-400"></i>
+                            Everything in Starter
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-300">
+                            <i class="fas fa-clock text-yellow-400"></i>
+                            <span class="text-yellow-300">Data export (coming soon)</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-300">
+                            <i class="fas fa-clock text-yellow-400"></i>
+                            <span class="text-yellow-300">Goal tracking (coming soon)</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-300">
+                            <i class="fas fa-clock text-yellow-400"></i>
+                            <span class="text-yellow-300">Weekly trends (coming soon)</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-300">
+                            <i class="fas fa-star text-purple-400"></i>
+                            <span>Priority feature requests</span>
+                        </li>
+                    </ul>
+                    <a href="https://buy.stripe.com/3cI5kDb2Ge0181R29r6c00z" target="_blank" class="block text-center py-3 bg-gray-700 rounded-lg font-semibold hover:bg-gray-600 transition-colors">
+                        Start 14-Day Free Trial
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-20 bg-gray-900">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-6">Ready to Track the Easy Way?</h2>
+            <p class="text-xl text-gray-400 mb-8">
+                Start your 14-day free trial today. Cancel anytime.
+            </p>
+            <a href="https://t.me/FitVoiceBot" target="_blank" class="inline-block px-8 py-4 bg-gradient-to-r from-purple-500 to-blue-500 rounded-lg font-bold text-lg hover:scale-105 transition-transform shadow-lg shadow-purple-500/50">
+                Start Free Trial on Telegram
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 bg-gray-800 border-t border-gray-700">
+        <div class="max-w-6xl mx-auto px-6 text-center text-gray-400">
+            <p>&copy; 2026 FitVoice. Built with ❤️ and AI.</p>
+            <p class="text-sm mt-2">Powered by Dipilato Automations Inc. • Made for fitness enthusiasts who hate typing</p>
+            <p class="text-xs mt-4">
+                <a href="https://billing.stripe.com/p/login/dR64irc5n0g74JG4gg" target="_blank" class="text-purple-400 hover:text-purple-300 underline">Manage Subscription / Cancel</a>
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
